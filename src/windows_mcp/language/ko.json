@@ -99,6 +99,9 @@
         },
         "EventLog": {
           "description": "Windows 이벤트 로그를 읽습니다. 키워드: 이벤트 로그, 로그, 이벤트 뷰어, 오류, 경고, 충돌, 감사, 채널, 공급자. mode=\"channels\" 는 레코드 수와 함께 채널을 나열하고, mode=\"providers\" 는 공급자를 나열하며, mode=\"query\" 는 채널의 이벤트를 최신순으로 한 줄씩 반환하고, mode=\"count\" 는 일치 개수만 반환합니다. level=\"error\" 는 심각과 오류를 포함합니다. since 는 15m, 2h, 3d 또는 ISO 시간을 받습니다. provider, event_id, xpath, name 으로 결과를 좁힙니다. 메시지는 max_chars 로 잘립니다. Security 채널을 읽으려면 관리자 권한이 필요합니다."
+        },
+        "Printer": {
+          "description": "프린터와 인쇄 대기열을 관리합니다. 키워드: 프린터, 인쇄, 스풀러, 드라이버, 포트, 인쇄 대기열, 인쇄 작업. mode=\"list\" 는 각 프린터를 드라이버, 포트, 상태와 함께 보여 주고, mode=\"info\" 는 한 프린터의 세부 정보를 보여 주며, mode=\"jobs\" 는 대기열을 나열하고 mode=\"job\" 은 job_id 로 작업을 취소, 일시 중지, 다시 시작, 재시작합니다. mode=\"drivers\" 와 mode=\"ports\" 는 mode=\"add\" 가 받는 값을 나열합니다. mode=\"add\" 에는 name, driver, port 가 필요하고, mode=\"modify\" 는 comment, location, port 를 변경하며, mode=\"delete\" 는 정확한 이름으로 프린터를 삭제하고, mode=\"default\" 는 기본 프린터를 표시하거나 설정합니다. 추가, 삭제, 수정에는 관리자 권한이 필요합니다. 드라이버 설치는 지원되지 않습니다."
         }
       }
     }

@@ -100,6 +100,9 @@
         },
         "EventLog": {
           "description": "读取 Windows 事件日志。关键词：事件日志、日志、事件查看器、错误、警告、崩溃、审核、通道、提供程序。mode=\"channels\" 列出通道及其记录数；mode=\"providers\" 列出提供程序；mode=\"query\" 按最新优先返回某个通道的事件，每行一条；mode=\"count\" 只返回匹配数量。level=\"error\" 包含严重和错误。since 接受 15m、2h、3d 或 ISO 时间；provider、event_id、xpath 和 name 可缩小结果范围。消息会截断到 max_chars。读取 Security 通道需要管理员权限。"
+        },
+        "Printer": {
+          "description": "管理打印机及其队列。关键词：打印机、打印、后台打印程序、驱动程序、端口、打印队列、打印作业。mode=\"list\" 显示每台打印机的驱动程序、端口和状态；mode=\"info\" 显示一台打印机的详细信息；mode=\"jobs\" 列出其队列，mode=\"job\" 按 job_id 取消、暂停、恢复或重新启动作业；mode=\"drivers\" 和 mode=\"ports\" 列出 mode=\"add\" 可接受的值。mode=\"add\" 需要 name、driver 和 port；mode=\"modify\" 更改 comment、location 或 port；mode=\"delete\" 按精确名称删除打印机；mode=\"default\" 显示或设置默认打印机。添加、删除和修改需要管理员权限；不支持安装驱动程序。"
         }
       }
     },
@@ -203,6 +206,9 @@
         },
         "EventLog": {
           "description": "讀取 Windows 事件記錄。關鍵詞：事件記錄、記錄、事件檢視器、錯誤、警告、當機、稽核、通道、提供者。mode=\"channels\" 列出通道及其記錄數；mode=\"providers\" 列出提供者；mode=\"query\" 依最新優先傳回某個通道的事件，每行一筆；mode=\"count\" 只傳回符合數量。level=\"error\" 包含嚴重與錯誤。since 接受 15m、2h、3d 或 ISO 時間；provider、event_id、xpath 和 name 可縮小結果範圍。訊息會截斷為 max_chars。讀取 Security 通道需要系統管理員權限。"
+        },
+        "Printer": {
+          "description": "管理印表機及其佇列。關鍵詞：印表機、列印、多工緩衝處理器、驅動程式、連接埠、列印佇列、列印工作。mode=\"list\" 顯示每台印表機的驅動程式、連接埠和狀態；mode=\"info\" 顯示一台印表機的詳細資料；mode=\"jobs\" 列出其佇列，mode=\"job\" 依 job_id 取消、暫停、繼續或重新啟動作業；mode=\"drivers\" 和 mode=\"ports\" 列出 mode=\"add\" 可接受的值。mode=\"add\" 需要 name、driver 和 port；mode=\"modify\" 變更 comment、location 或 port；mode=\"delete\" 依精確名稱刪除印表機；mode=\"default\" 顯示或設定預設印表機。新增、刪除和修改需要系統管理員權限；不支援安裝驅動程式。"
         }
       }
     }

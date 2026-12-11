@@ -19,6 +19,7 @@ OTHER = frozenset(
         "WaitFor",
         "DisplayInventory",
         "EventLog",
+        "Printer",
     }
 )
 MODES = {

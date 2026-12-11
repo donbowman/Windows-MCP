@@ -99,6 +99,9 @@
         },
         "EventLog": {
           "description": "Windows のイベント ログを読み取ります。キーワード: イベント ログ、ログ、イベント ビューアー、エラー、警告、クラッシュ、監査、チャネル、プロバイダー。mode=\"channels\" はレコード数付きでチャネルを一覧表示し、mode=\"providers\" はプロバイダーを一覧表示し、mode=\"query\" はチャネルのイベントを新しい順に 1 行ずつ返し、mode=\"count\" は一致件数だけを返します。level=\"error\" は重大とエラーを含みます。since は 15m、2h、3d、または ISO 時刻を受け付けます。provider、event_id、xpath、name で結果を絞り込めます。メッセージは max_chars で切り詰められます。Security チャネルの読み取りには管理者権限が必要です。"
+        },
+        "Printer": {
+          "description": "プリンターとそのキューを管理します。キーワード: プリンター、印刷、スプーラー、ドライバー、ポート、印刷キュー、印刷ジョブ。mode=\"list\" は各プリンターをドライバー、ポート、状態とともに表示し、mode=\"info\" は 1 台の詳細を表示し、mode=\"jobs\" はそのキューを一覧表示し、mode=\"job\" は job_id でジョブをキャンセル、一時停止、再開、再起動します。mode=\"drivers\" と mode=\"ports\" は mode=\"add\" が受け付ける値を一覧表示します。mode=\"add\" には name、driver、port が必要で、mode=\"modify\" は comment、location、port を変更し、mode=\"delete\" は完全一致の名前でプリンターを削除し、mode=\"default\" は既定のプリンターを表示または設定します。追加、削除、変更には管理者権限が必要です。ドライバーのインストールには対応していません。"
         }
       }
     }

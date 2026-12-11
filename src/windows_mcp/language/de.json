@@ -99,6 +99,9 @@
         },
         "EventLog": {
           "description": "Liest das Windows-Ereignisprotokoll. Schlüsselwörter: Ereignisprotokoll, Protokolle, Ereignisanzeige, Fehler, Warnungen, Absturz, Audit, Kanal, Anbieter. mode=\"channels\" listet Kanäle mit Datensatzzahlen; mode=\"providers\" listet Anbieter; mode=\"query\" liefert die Ereignisse eines Kanals, neueste zuerst, eine Zeile pro Ereignis; mode=\"count\" liefert nur die Anzahl der Treffer. level=\"error\" umfasst kritisch und Fehler. since akzeptiert 15m, 2h, 3d oder eine ISO-Zeit; provider, event_id, xpath und name schränken das Ergebnis ein. Meldungen werden auf max_chars gekürzt. Der Kanal Security erfordert Administratorrechte."
+        },
+        "Printer": {
+          "description": "Verwaltet Drucker und ihre Warteschlangen. Schlüsselwörter: Drucker, Drucken, Spooler, Treiber, Anschluss, Druckwarteschlange, Druckauftrag. mode=\"list\" zeigt jeden Drucker mit Treiber, Anschluss und Status; mode=\"info\" beschreibt einen; mode=\"jobs\" listet seine Warteschlange und mode=\"job\" bricht einen Auftrag ab, pausiert, setzt fort oder startet neu per job_id; mode=\"drivers\" und mode=\"ports\" listen die Werte, die mode=\"add\" akzeptiert. mode=\"add\" braucht name, driver und port; mode=\"modify\" ändert comment, location oder port; mode=\"delete\" entfernt einen Drucker mit exaktem Namen; mode=\"default\" zeigt oder setzt den Standarddrucker. Hinzufügen, Löschen und Ändern erfordern Administratorrechte; die Treiberinstallation wird nicht unterstützt."
         }
       }
     }

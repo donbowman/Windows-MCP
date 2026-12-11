@@ -11,6 +11,7 @@ from windows_mcp.tools import (
     job,
     multi,
     notification,
+    printer,
     process,
     read_text,
     registry,
@@ -34,6 +35,7 @@ _MODULES = [
     process,
     job,
     notification,
+    printer,
     read_text,
     registry,
 ]

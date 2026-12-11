@@ -57,6 +57,7 @@ EXPECTED_TOOLS = {
     "MultiSelect",
     "Notification",
     "PowerShell",
+    "Printer",
     "Process",
     "ReadText",
     "Registry",

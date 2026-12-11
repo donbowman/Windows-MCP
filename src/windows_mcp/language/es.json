@@ -99,6 +99,9 @@
         },
         "EventLog": {
           "description": "Lee el registro de eventos de Windows. Palabras clave: registro de eventos, registros, visor de eventos, errores, advertencias, fallo, auditoría, canal, proveedor. mode=\"channels\" lista los canales con su número de registros; mode=\"providers\" lista los proveedores; mode=\"query\" devuelve los eventos de un canal, los más recientes primero, una línea por evento; mode=\"count\" devuelve solo cuántos coinciden. level=\"error\" incluye crítico y error. since acepta 15m, 2h, 3d o una hora ISO; provider, event_id, xpath y name acotan el resultado. Los mensajes se recortan a max_chars. El canal Security requiere administrador."
+        },
+        "Printer": {
+          "description": "Administra impresoras y sus colas. Palabras clave: impresora, impresión, spooler, controlador, puerto, cola de impresión, trabajo de impresión. mode=\"list\" muestra cada impresora con controlador, puerto y estado; mode=\"info\" detalla una; mode=\"jobs\" lista su cola y mode=\"job\" cancela, pausa, reanuda o reinicia un trabajo por job_id; mode=\"drivers\" y mode=\"ports\" listan los valores que acepta mode=\"add\". mode=\"add\" requiere name, driver y port; mode=\"modify\" cambia comment, location o port; mode=\"delete\" elimina una impresora por nombre exacto; mode=\"default\" muestra o establece la impresora predeterminada. Agregar, eliminar y modificar requieren administrador; no se admite instalar controladores."
         }
       }
     }

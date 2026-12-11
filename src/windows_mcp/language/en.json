@@ -99,6 +99,9 @@
         },
         "EventLog": {
           "description": "Read the Windows event log. Keywords: event log, logs, event viewer, errors, warnings, crash, audit, channel, provider. mode=\"channels\" lists channels with record counts; mode=\"providers\" lists publishers; mode=\"query\" returns a channel's events newest first, one line each; mode=\"count\" returns only how many match. level=\"error\" includes critical and error. since takes 15m, 2h, 3d or an ISO time; provider, event_id, xpath and name narrow the result. Messages are truncated to max_chars. Reading the Security channel needs administrator."
+        },
+        "Printer": {
+          "description": "Manage printers and their queues. Keywords: printer, printing, spooler, driver, port, print queue, print job. mode=\"list\" shows each printer with driver, port and status; mode=\"info\" details one; mode=\"jobs\" lists its queue and mode=\"job\" cancels, pauses, resumes or restarts one by job_id; mode=\"drivers\" and mode=\"ports\" list the values mode=\"add\" accepts. mode=\"add\" needs name, driver and port; mode=\"modify\" changes comment, location or port; mode=\"delete\" removes a printer by exact name; mode=\"default\" shows or sets the default printer. Adding, deleting and modifying need an administrator; driver installation is not supported."
         }
       }
     }

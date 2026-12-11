@@ -99,6 +99,9 @@
         },
         "EventLog": {
           "description": "Lit le journal des événements Windows. Mots-clés : journal des événements, journaux, observateur d'événements, erreurs, avertissements, plantage, audit, canal, fournisseur. mode=\"channels\" liste les canaux avec leur nombre d'enregistrements ; mode=\"providers\" liste les fournisseurs ; mode=\"query\" renvoie les événements d'un canal, les plus récents d'abord, une ligne par événement ; mode=\"count\" renvoie seulement le nombre de correspondances. level=\"error\" inclut critique et erreur. since accepte 15m, 2h, 3d ou une heure ISO ; provider, event_id, xpath et name restreignent le résultat. Les messages sont tronqués à max_chars. Le canal Security nécessite un administrateur."
+        },
+        "Printer": {
+          "description": "Gère les imprimantes et leurs files d'attente. Mots-clés : imprimante, impression, spouleur, pilote, port, file d'impression, tâche d'impression. mode=\"list\" affiche chaque imprimante avec pilote, port et état ; mode=\"info\" détaille une imprimante ; mode=\"jobs\" liste sa file et mode=\"job\" annule, met en pause, reprend ou redémarre une tâche via job_id ; mode=\"drivers\" et mode=\"ports\" listent les valeurs acceptées par mode=\"add\". mode=\"add\" exige name, driver et port ; mode=\"modify\" change comment, location ou port ; mode=\"delete\" supprime une imprimante par nom exact ; mode=\"default\" affiche ou définit l'imprimante par défaut. Ajouter, supprimer et modifier nécessitent un administrateur ; l'installation de pilotes n'est pas prise en charge."
         }
       }
     }
