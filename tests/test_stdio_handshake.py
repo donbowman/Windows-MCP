@@ -60,6 +60,7 @@ EXPECTED_TOOLS = {
     "Printer",
     "Process",
     "ReadText",
+    "Share",
     "Registry",
     "Scrape",
     "Screenshot",

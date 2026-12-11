@@ -15,6 +15,7 @@ from windows_mcp.tools import (
     process,
     read_text,
     registry,
+    share,
     scrape,
     shell,
     snapshot,
@@ -38,6 +39,7 @@ _MODULES = [
     printer,
     read_text,
     registry,
+    share,
 ]
 
 

@@ -102,6 +102,9 @@
         },
         "Printer": {
           "description": "프린터와 인쇄 대기열을 관리합니다. 키워드: 프린터, 인쇄, 스풀러, 드라이버, 포트, 인쇄 대기열, 인쇄 작업. mode=\"list\" 는 각 프린터를 드라이버, 포트, 상태와 함께 보여 주고, mode=\"info\" 는 한 프린터의 세부 정보를 보여 주며, mode=\"jobs\" 는 대기열을 나열하고 mode=\"job\" 은 job_id 로 작업을 취소, 일시 중지, 다시 시작, 재시작합니다. mode=\"drivers\" 와 mode=\"ports\" 는 mode=\"add\" 가 받는 값을 나열합니다. mode=\"add\" 에는 name, driver, port 가 필요하고, mode=\"modify\" 는 comment, location, port 를 변경하며, mode=\"delete\" 는 정확한 이름으로 프린터를 삭제하고, mode=\"default\" 는 기본 프린터를 표시하거나 설정합니다. 추가, 삭제, 수정에는 관리자 권한이 필요합니다. 드라이버 설치는 지원되지 않습니다."
+        },
+        "Share": {
+          "description": "SMB 공유와 마운트된 네트워크 드라이브를 관리합니다. 키워드: 공유, SMB, UNC, WebDAV, 네트워크 드라이브, 마운트, 드라이브 매핑. mode=\"list\" 는 로컬 공유를 경로, 종류, 설명, 사용량과 함께 보여 주고, mode=\"info\" 는 하나를 자세히 보여 줍니다. mode=\"add\", mode=\"modify\", mode=\"delete\" 는 로컬 공유를 변경하며 관리자 엔드포인트가 필요합니다. mode=\"mappings\" 는 마운트된 드라이브를 나열하고, mode=\"mount\" 는 SMB UNC 경로 또는 WebDAV URL(http:// 또는 https://)을 드라이브 문자에 연결하며 mode=\"unmount\" 는 연결을 끊습니다. 연결은 로그온 세션에 속하므로 비관리자 엔드포인트에서 수행합니다. WebDAV에는 WebClient 서비스가 필요합니다."
         }
       }
     }

@@ -102,6 +102,9 @@
         },
         "Printer": {
           "description": "プリンターとそのキューを管理します。キーワード: プリンター、印刷、スプーラー、ドライバー、ポート、印刷キュー、印刷ジョブ。mode=\"list\" は各プリンターをドライバー、ポート、状態とともに表示し、mode=\"info\" は 1 台の詳細を表示し、mode=\"jobs\" はそのキューを一覧表示し、mode=\"job\" は job_id でジョブをキャンセル、一時停止、再開、再起動します。mode=\"drivers\" と mode=\"ports\" は mode=\"add\" が受け付ける値を一覧表示します。mode=\"add\" には name、driver、port が必要で、mode=\"modify\" は comment、location、port を変更し、mode=\"delete\" は完全一致の名前でプリンターを削除し、mode=\"default\" は既定のプリンターを表示または設定します。追加、削除、変更には管理者権限が必要です。ドライバーのインストールには対応していません。"
+        },
+        "Share": {
+          "description": "SMB 共有とマウントされたネットワーク ドライブを管理します。キーワード: 共有、SMB、UNC、WebDAV、ネットワーク ドライブ、マウント、ドライブの割り当て。mode=\"list\" はローカル共有をパス、種類、備考、使用状況とともに表示し、mode=\"info\" は 1 つを詳しく表示します。mode=\"add\"、mode=\"modify\"、mode=\"delete\" はローカル共有を変更し、管理者エンドポイントが必要です。mode=\"mappings\" はマウントされたドライブを一覧表示し、mode=\"mount\" は SMB の UNC パスまたは WebDAV の URL (http:// または https://) をドライブ文字に接続し、mode=\"unmount\" は切断します。接続はログオン セッションに属するため、非管理者エンドポイントから行います。WebDAV には WebClient サービスが必要です。"
         }
       }
     }

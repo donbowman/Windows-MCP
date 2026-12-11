@@ -103,6 +103,9 @@
         },
         "Printer": {
           "description": "Gere impressoras e as suas filas. Palavras-chave: impressora, impressão, spooler, controlador, porta, fila de impressão, trabalho de impressão. mode=\"list\" mostra cada impressora com controlador, porta e estado; mode=\"info\" detalha uma; mode=\"jobs\" lista a sua fila e mode=\"job\" cancela, pausa, retoma ou reinicia um trabalho por job_id; mode=\"drivers\" e mode=\"ports\" listam os valores que mode=\"add\" aceita. mode=\"add\" requer name, driver e port; mode=\"modify\" altera comment, location ou port; mode=\"delete\" remove uma impressora pelo nome exato; mode=\"default\" mostra ou define a impressora predefinida. Adicionar, eliminar e alterar exigem administrador; a instalação de controladores não é suportada."
+        },
+        "Share": {
+          "description": "Gere partilhas SMB e unidades de rede montadas. Palavras-chave: partilha, SMB, UNC, WebDAV, unidade de rede, montar, mapear unidade. mode=\"list\" mostra as partilhas locais com caminho, tipo, observação e utilização; mode=\"info\" detalha uma; mode=\"add\", mode=\"modify\" e mode=\"delete\" alteram partilhas locais e exigem o endpoint de administração; mode=\"mappings\" lista as unidades montadas; mode=\"mount\" liga um caminho UNC SMB ou um URL WebDAV (http:// ou https://) a uma letra de unidade e mode=\"unmount\" desliga-a. As ligações pertencem à sessão de início de sessão, por isso vêm do endpoint sem privilégios. WebDAV requer o serviço WebClient."
         }
       }
     }

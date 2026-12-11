@@ -102,6 +102,9 @@
         },
         "Printer": {
           "description": "Administra impresoras y sus colas. Palabras clave: impresora, impresión, spooler, controlador, puerto, cola de impresión, trabajo de impresión. mode=\"list\" muestra cada impresora con controlador, puerto y estado; mode=\"info\" detalla una; mode=\"jobs\" lista su cola y mode=\"job\" cancela, pausa, reanuda o reinicia un trabajo por job_id; mode=\"drivers\" y mode=\"ports\" listan los valores que acepta mode=\"add\". mode=\"add\" requiere name, driver y port; mode=\"modify\" cambia comment, location o port; mode=\"delete\" elimina una impresora por nombre exacto; mode=\"default\" muestra o establece la impresora predeterminada. Agregar, eliminar y modificar requieren administrador; no se admite instalar controladores."
+        },
+        "Share": {
+          "description": "Administra recursos compartidos SMB y unidades de red montadas. Palabras clave: recurso compartido, SMB, UNC, WebDAV, unidad de red, montar, asignar unidad. mode=\"list\" muestra los recursos locales con ruta, tipo, comentario y uso; mode=\"info\" detalla uno; mode=\"add\", mode=\"modify\" y mode=\"delete\" cambian recursos locales y necesitan el endpoint de administración; mode=\"mappings\" lista las unidades montadas; mode=\"mount\" conecta una ruta UNC SMB o una URL WebDAV (http:// o https://) a una letra de unidad y mode=\"unmount\" la desconecta. Las conexiones pertenecen a la sesión de inicio, así que vienen del endpoint sin privilegios. WebDAV requiere el servicio WebClient."
         }
       }
     }

@@ -742,7 +742,7 @@ is still accepted for compatibility but no longer affects takeover.
 | `balanced` (B) | Everything in A, plus PowerShell, Job `start`/`kill`, Notification, App `launch`/`launch_executable`, Process `kill`, and Clipboard `set`. |
 | `strict` (C) | All tools except ControlStatus, matching the previous gate behavior. |
 
-FileSystem, Registry, Printer, EventLog, Snapshot, Screenshot, ReadText, Scrape, Wait, WaitFor, DisplayInventory,
+FileSystem, Registry, Share, Printer, EventLog, Snapshot, Screenshot, ReadText, Scrape, Wait, WaitFor, DisplayInventory,
 Process `list`, Job `status`, and Clipboard `get` bypass ownership in A and B. This classification
 concerns desktop interference, not permissions or data safety. PowerShell can still
 operate the UI, and file/registry operations can have other side effects.
@@ -955,6 +955,10 @@ MCP Client can access the following tools to interact with Windows:
 - `App`: Launch an application by Start Menu name or strictly by executable path with separated argv and optional cwd; resize, move, and switch between windows.
 - `PowerShell`: To execute PowerShell commands.
 - `FileSystem`: Read, write, copy, move, delete, list, search, and inspect files and directories.
+- `Share`: Manage SMB shares and mounted drives. `mode="list"`/`mode="info"` read local
+  shares, `mode="add"`/`mode="modify"`/`mode="delete"` change them (admin endpoint),
+  `mode="mappings"` lists mounted drives, and `mode="mount"`/`mode="unmount"` connect an SMB
+  UNC or a WebDAV `http(s)://` URL to a drive letter.
 - `Printer`: Manage printers and queues. `mode="list"`/`mode="info"` read printers with
   decoded status, `mode="add"`/`mode="modify"`/`mode="delete"` change them, `mode="drivers"` and
   `mode="ports"` list what `add` accepts, and `mode="jobs"` plus `mode="job"` read and control

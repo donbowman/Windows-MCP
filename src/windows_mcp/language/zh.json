@@ -103,6 +103,9 @@
         },
         "Printer": {
           "description": "管理打印机及其队列。关键词：打印机、打印、后台打印程序、驱动程序、端口、打印队列、打印作业。mode=\"list\" 显示每台打印机的驱动程序、端口和状态；mode=\"info\" 显示一台打印机的详细信息；mode=\"jobs\" 列出其队列，mode=\"job\" 按 job_id 取消、暂停、恢复或重新启动作业；mode=\"drivers\" 和 mode=\"ports\" 列出 mode=\"add\" 可接受的值。mode=\"add\" 需要 name、driver 和 port；mode=\"modify\" 更改 comment、location 或 port；mode=\"delete\" 按精确名称删除打印机；mode=\"default\" 显示或设置默认打印机。添加、删除和修改需要管理员权限；不支持安装驱动程序。"
+        },
+        "Share": {
+          "description": "管理 SMB 共享和已装载的网络驱动器。关键词：共享、SMB、UNC、WebDAV、网络驱动器、装载、映射驱动器。mode=\"list\" 显示本地共享的路径、类型、备注和使用情况；mode=\"info\" 显示其中一个的详细信息；mode=\"add\"、mode=\"modify\" 和 mode=\"delete\" 更改本地共享，需要管理员端点；mode=\"mappings\" 列出已装载的驱动器；mode=\"mount\" 将 SMB UNC 路径或 WebDAV URL（http:// 或 https://）连接到驱动器号，mode=\"unmount\" 断开连接。连接属于登录会话，因此来自非管理员端点。WebDAV 需要 WebClient 服务。"
         }
       }
     },
@@ -209,6 +212,9 @@
         },
         "Printer": {
           "description": "管理印表機及其佇列。關鍵詞：印表機、列印、多工緩衝處理器、驅動程式、連接埠、列印佇列、列印工作。mode=\"list\" 顯示每台印表機的驅動程式、連接埠和狀態；mode=\"info\" 顯示一台印表機的詳細資料；mode=\"jobs\" 列出其佇列，mode=\"job\" 依 job_id 取消、暫停、繼續或重新啟動作業；mode=\"drivers\" 和 mode=\"ports\" 列出 mode=\"add\" 可接受的值。mode=\"add\" 需要 name、driver 和 port；mode=\"modify\" 變更 comment、location 或 port；mode=\"delete\" 依精確名稱刪除印表機；mode=\"default\" 顯示或設定預設印表機。新增、刪除和修改需要系統管理員權限；不支援安裝驅動程式。"
+        },
+        "Share": {
+          "description": "管理 SMB 共用和已掛載的網路磁碟機。關鍵詞：共用、SMB、UNC、WebDAV、網路磁碟機、掛載、對應磁碟機。mode=\"list\" 顯示本機共用的路徑、類型、備註和使用情況；mode=\"info\" 顯示其中一個的詳細資料；mode=\"add\"、mode=\"modify\" 和 mode=\"delete\" 變更本機共用，需要系統管理員端點；mode=\"mappings\" 列出已掛載的磁碟機；mode=\"mount\" 將 SMB UNC 路徑或 WebDAV URL（http:// 或 https://）連接到磁碟機代號，mode=\"unmount\" 中斷連接。連線屬於登入工作階段，因此來自非管理員端點。WebDAV 需要 WebClient 服務。"
         }
       }
     }

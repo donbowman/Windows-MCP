@@ -102,6 +102,9 @@
         },
         "Printer": {
           "description": "Gère les imprimantes et leurs files d'attente. Mots-clés : imprimante, impression, spouleur, pilote, port, file d'impression, tâche d'impression. mode=\"list\" affiche chaque imprimante avec pilote, port et état ; mode=\"info\" détaille une imprimante ; mode=\"jobs\" liste sa file et mode=\"job\" annule, met en pause, reprend ou redémarre une tâche via job_id ; mode=\"drivers\" et mode=\"ports\" listent les valeurs acceptées par mode=\"add\". mode=\"add\" exige name, driver et port ; mode=\"modify\" change comment, location ou port ; mode=\"delete\" supprime une imprimante par nom exact ; mode=\"default\" affiche ou définit l'imprimante par défaut. Ajouter, supprimer et modifier nécessitent un administrateur ; l'installation de pilotes n'est pas prise en charge."
+        },
+        "Share": {
+          "description": "Gère les partages SMB et les lecteurs réseau montés. Mots-clés : partage, SMB, UNC, WebDAV, lecteur réseau, monter, connecter un lecteur. mode=\"list\" affiche les partages locaux avec chemin, type, remarque et utilisation ; mode=\"info\" en détaille un ; mode=\"add\", mode=\"modify\" et mode=\"delete\" modifient les partages locaux et nécessitent le point d'accès administrateur ; mode=\"mappings\" liste les lecteurs montés ; mode=\"mount\" connecte un chemin UNC SMB ou une URL WebDAV (http:// ou https://) à une lettre de lecteur et mode=\"unmount\" le déconnecte. Les connexions appartiennent à la session ouverte, elles viennent donc du point d'accès non élevé. WebDAV nécessite le service WebClient."
         }
       }
     }

@@ -20,6 +20,7 @@ OTHER = frozenset(
         "DisplayInventory",
         "EventLog",
         "Printer",
+        "Share",
     }
 )
 MODES = {

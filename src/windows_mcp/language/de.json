@@ -102,6 +102,9 @@
         },
         "Printer": {
           "description": "Verwaltet Drucker und ihre Warteschlangen. Schlüsselwörter: Drucker, Drucken, Spooler, Treiber, Anschluss, Druckwarteschlange, Druckauftrag. mode=\"list\" zeigt jeden Drucker mit Treiber, Anschluss und Status; mode=\"info\" beschreibt einen; mode=\"jobs\" listet seine Warteschlange und mode=\"job\" bricht einen Auftrag ab, pausiert, setzt fort oder startet neu per job_id; mode=\"drivers\" und mode=\"ports\" listen die Werte, die mode=\"add\" akzeptiert. mode=\"add\" braucht name, driver und port; mode=\"modify\" ändert comment, location oder port; mode=\"delete\" entfernt einen Drucker mit exaktem Namen; mode=\"default\" zeigt oder setzt den Standarddrucker. Hinzufügen, Löschen und Ändern erfordern Administratorrechte; die Treiberinstallation wird nicht unterstützt."
+        },
+        "Share": {
+          "description": "Verwaltet SMB-Freigaben und verbundene Netzlaufwerke. Schlüsselwörter: Freigabe, SMB, UNC, WebDAV, Netzlaufwerk, bereitstellen, Laufwerk verbinden. mode=\"list\" zeigt die lokalen Freigaben mit Pfad, Art, Bemerkung und Nutzung; mode=\"info\" beschreibt eine; mode=\"add\", mode=\"modify\" und mode=\"delete\" ändern lokale Freigaben und benötigen den Admin-Endpunkt; mode=\"mappings\" listet verbundene Laufwerke; mode=\"mount\" verbindet einen SMB-UNC-Pfad oder eine WebDAV-URL (http:// oder https://) mit einem Laufwerksbuchstaben und mode=\"unmount\" trennt sie. Verbindungen gehören zur Anmeldesitzung und kommen daher vom nicht erhöhten Endpunkt. WebDAV erfordert den Dienst WebClient."
         }
       }
     }
