@@ -84,6 +84,9 @@
         },
         "WaitFor": {
           "description": "Waits until a UI condition is satisfied, polling the Windows accessibility tree inside the tool to avoid repeated Snapshot calls. Conditions: text_exists, active_window, element_exists, element_enabled, focused_element. Provide text and/or window_name depending on the condition. Set use_dom=True for browser DOM text."
+        },
+        "ReadText": {
+          "description": "Read text on screen with the Windows OCR engine. Keywords: OCR, read text, screen text, image text, canvas, terminal. Accessibility trees expose text only for controls that implement a text pattern; canvas, terminal, video and image content exposes none, so this reads pixels instead. By default it reads the whole screen. Set window_name to read only that window (fuzzy title match) or region=[left, top, right, bottom] in virtual-desktop pixels; region wins when both are given. Set language to a BCP-47 tag such as en-US when the text is not in your profile language. Set include_boxes=True to get every line and word with absolute screen coordinates for Click. Set max_chars to change the output cap. Needs the ocr extra and a Windows OCR language pack."
         }
       }
     }
