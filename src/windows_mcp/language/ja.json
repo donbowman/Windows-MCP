@@ -93,6 +93,9 @@
             "job_id": "start が返した id。status で省略すると、代わりにすべての job を一覧します。",
             "offset": "読み取り済みのバイト offset。前回の status が返した次の offset を渡すと、新しい出力だけを読み取れます。"
           }
+        },
+        "ReadText": {
+          "description": "Windows OCR エンジンで画面上のテキストを読み取ります。キーワード: OCR、テキスト読み取り、画面テキスト、画像テキスト、canvas、terminal。アクセシビリティツリーはテキストパターンを持つコントロールのテキストしか公開しないため、canvas、terminal、動画、画像の内容は取得できません。代わりにピクセルを読み取ります。既定では画面全体を読み取ります。window_name でそのウィンドウだけを読み取り（タイトルのあいまい一致）、または仮想デスクトップのピクセルで region=[left, top, right, bottom] を指定します。両方を指定した場合は region が優先されます。テキストがプロファイルの言語でない場合は、language に en-US のような BCP-47 タグを設定します。include_boxes=True を設定すると、Click に使える絶対画面座標付きで各行と各単語を取得します。max_chars で出力上限を変更します。ocr 拡張と Windows OCR の言語パックが必要です。"
         }
       }
     }

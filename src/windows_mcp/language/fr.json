@@ -93,6 +93,9 @@
             "job_id": "L’id renvoyé par start. À omettre dans status pour lister tous les jobs à la place.",
             "offset": "Décalage en octets déjà lu. Passez le prochain offset renvoyé par le status précédent pour ne lire que le nouveau contenu."
           }
+        },
+        "ReadText": {
+          "description": "Lit le texte à l'écran avec le moteur OCR de Windows. Mots-clés : OCR, lire du texte, texte à l'écran, texte d'image, canvas, terminal. Les arbres d'accessibilité n'exposent du texte que pour les contrôles dotés d'un modèle de texte ; le contenu canvas, terminal, vidéo et image n'en expose aucun, donc ceci lit les pixels. Par défaut, lit tout l'écran. Définissez window_name pour ne lire que cette fenêtre (correspondance floue du titre) ou region=[left, top, right, bottom] en pixels du bureau virtuel ; region est prioritaire si les deux sont fournis. Définissez language avec une étiquette BCP-47 comme en-US lorsque le texte n'est pas dans la langue de votre profil. Définissez include_boxes=True pour obtenir chaque ligne et chaque mot avec des coordonnées écran absolues pour Click. Définissez max_chars pour changer la limite de sortie. Nécessite l'extra ocr et un module linguistique OCR de Windows."
         }
       }
     }

@@ -742,7 +742,7 @@ is still accepted for compatibility but no longer affects takeover.
 | `balanced` (B) | Everything in A, plus PowerShell, Job `start`/`kill`, Notification, App `launch`/`launch_executable`, Process `kill`, and Clipboard `set`. |
 | `strict` (C) | All tools except ControlStatus, matching the previous gate behavior. |
 
-FileSystem, Registry, Snapshot, Screenshot, Scrape, Wait, WaitFor, DisplayInventory,
+FileSystem, Registry, Snapshot, Screenshot, ReadText, Scrape, Wait, WaitFor, DisplayInventory,
 Process `list`, Job `status`, and Clipboard `get` bypass ownership in A and B. This classification
 concerns desktop interference, not permissions or data safety. PowerShell can still
 operate the UI, and file/registry operations can have other side effects.

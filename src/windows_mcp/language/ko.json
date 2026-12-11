@@ -93,6 +93,9 @@
             "job_id": "start 가 반환한 id 입니다. status 에서 생략하면 대신 모든 job 을 나열합니다.",
             "offset": "이미 읽은 바이트 offset 입니다. 이전 status 가 반환한 다음 offset 을 전달하면 새 출력만 읽습니다."
           }
+        },
+        "ReadText": {
+          "description": "Windows OCR 엔진으로 화면의 텍스트를 읽습니다. 키워드: OCR, 텍스트 읽기, 화면 텍스트, 이미지 텍스트, canvas, terminal. 접근성 트리는 텍스트 패턴을 구현한 컨트롤의 텍스트만 제공하므로 canvas, terminal, 동영상, 이미지 내용은 제공하지 않습니다. 대신 픽셀을 읽습니다. 기본적으로 전체 화면을 읽습니다. window_name 으로 해당 창만 읽거나(제목 유사 일치) 가상 데스크톱 픽셀 단위로 region=[left, top, right, bottom] 을 지정합니다. 둘 다 주면 region 이 우선합니다. 텍스트가 프로필 언어가 아니면 language 에 en-US 같은 BCP-47 태그를 설정합니다. include_boxes=True 를 설정하면 Click 에 쓸 절대 화면 좌표와 함께 각 줄과 단어를 반환합니다. max_chars 로 출력 한도를 바꿉니다. ocr 추가 기능과 Windows OCR 언어 팩이 필요합니다."
         }
       }
     }
