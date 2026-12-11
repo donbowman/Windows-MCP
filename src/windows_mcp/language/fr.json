@@ -96,6 +96,9 @@
         },
         "ReadText": {
           "description": "Lit le texte à l'écran avec le moteur OCR de Windows. Mots-clés : OCR, lire du texte, texte à l'écran, texte d'image, canvas, terminal. Les arbres d'accessibilité n'exposent du texte que pour les contrôles dotés d'un modèle de texte ; le contenu canvas, terminal, vidéo et image n'en expose aucun, donc ceci lit les pixels. Par défaut, lit tout l'écran. Définissez window_name pour ne lire que cette fenêtre (correspondance floue du titre) ou region=[left, top, right, bottom] en pixels du bureau virtuel ; region est prioritaire si les deux sont fournis. Définissez language avec une étiquette BCP-47 comme en-US lorsque le texte n'est pas dans la langue de votre profil. Définissez include_boxes=True pour obtenir chaque ligne et chaque mot avec des coordonnées écran absolues pour Click. Définissez max_chars pour changer la limite de sortie. Nécessite l'extra ocr et un module linguistique OCR de Windows."
+        },
+        "EventLog": {
+          "description": "Lit le journal des événements Windows. Mots-clés : journal des événements, journaux, observateur d'événements, erreurs, avertissements, plantage, audit, canal, fournisseur. mode=\"channels\" liste les canaux avec leur nombre d'enregistrements ; mode=\"providers\" liste les fournisseurs ; mode=\"query\" renvoie les événements d'un canal, les plus récents d'abord, une ligne par événement ; mode=\"count\" renvoie seulement le nombre de correspondances. level=\"error\" inclut critique et erreur. since accepte 15m, 2h, 3d ou une heure ISO ; provider, event_id, xpath et name restreignent le résultat. Les messages sont tronqués à max_chars. Le canal Security nécessite un administrateur."
         }
       }
     }

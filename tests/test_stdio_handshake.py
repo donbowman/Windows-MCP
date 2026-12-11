@@ -49,6 +49,7 @@ EXPECTED_TOOLS = {
     "Clipboard",
     "ControlStatus",
     "DisplayInventory",
+    "EventLog",
     "FileSystem",
     "Job",
     "Move",

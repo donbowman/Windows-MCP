@@ -97,6 +97,9 @@
         },
         "ReadText": {
           "description": "Lê texto no ecrã com o motor OCR do Windows. Palavras-chave: OCR, ler texto, texto no ecrã, texto de imagem, canvas, terminal. As árvores de acessibilidade só expõem texto de controlos que implementam um padrão de texto; conteúdo de canvas, terminal, vídeo e imagem não expõe nenhum, por isso isto lê píxeis. Por predefinição lê o ecrã inteiro. Defina window_name para ler apenas essa janela (correspondência difusa de título) ou region=[left, top, right, bottom] em píxeis do ambiente de trabalho virtual; region tem prioridade quando ambos são indicados. Defina language com uma etiqueta BCP-47 como en-US quando o texto não estiver no idioma do seu perfil. Defina include_boxes=True para obter cada linha e palavra com coordenadas absolutas de ecrã para Click. Defina max_chars para alterar o limite de saída. Requer o extra ocr e um pacote de idioma OCR do Windows."
+        },
+        "EventLog": {
+          "description": "Lê o registo de eventos do Windows. Palavras-chave: registo de eventos, registos, visualizador de eventos, erros, avisos, falha, auditoria, canal, fornecedor. mode=\"channels\" lista os canais com o número de registos; mode=\"providers\" lista os fornecedores; mode=\"query\" devolve os eventos de um canal, os mais recentes primeiro, uma linha por evento; mode=\"count\" devolve apenas quantos correspondem. level=\"error\" inclui crítico e erro. since aceita 15m, 2h, 3d ou uma hora ISO; provider, event_id, xpath e name restringem o resultado. As mensagens são truncadas em max_chars. O canal Security requer administrador."
         }
       }
     }

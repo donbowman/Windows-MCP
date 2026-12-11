@@ -96,6 +96,9 @@
         },
         "ReadText": {
           "description": "Windows OCR エンジンで画面上のテキストを読み取ります。キーワード: OCR、テキスト読み取り、画面テキスト、画像テキスト、canvas、terminal。アクセシビリティツリーはテキストパターンを持つコントロールのテキストしか公開しないため、canvas、terminal、動画、画像の内容は取得できません。代わりにピクセルを読み取ります。既定では画面全体を読み取ります。window_name でそのウィンドウだけを読み取り（タイトルのあいまい一致）、または仮想デスクトップのピクセルで region=[left, top, right, bottom] を指定します。両方を指定した場合は region が優先されます。テキストがプロファイルの言語でない場合は、language に en-US のような BCP-47 タグを設定します。include_boxes=True を設定すると、Click に使える絶対画面座標付きで各行と各単語を取得します。max_chars で出力上限を変更します。ocr 拡張と Windows OCR の言語パックが必要です。"
+        },
+        "EventLog": {
+          "description": "Windows のイベント ログを読み取ります。キーワード: イベント ログ、ログ、イベント ビューアー、エラー、警告、クラッシュ、監査、チャネル、プロバイダー。mode=\"channels\" はレコード数付きでチャネルを一覧表示し、mode=\"providers\" はプロバイダーを一覧表示し、mode=\"query\" はチャネルのイベントを新しい順に 1 行ずつ返し、mode=\"count\" は一致件数だけを返します。level=\"error\" は重大とエラーを含みます。since は 15m、2h、3d、または ISO 時刻を受け付けます。provider、event_id、xpath、name で結果を絞り込めます。メッセージは max_chars で切り詰められます。Security チャネルの読み取りには管理者権限が必要です。"
         }
       }
     }

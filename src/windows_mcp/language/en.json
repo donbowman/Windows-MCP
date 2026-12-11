@@ -96,6 +96,9 @@
         },
         "ReadText": {
           "description": "Read text on screen with the Windows OCR engine. Keywords: OCR, read text, screen text, image text, canvas, terminal. Accessibility trees expose text only for controls that implement a text pattern; canvas, terminal, video and image content exposes none, so this reads pixels instead. By default it reads the whole screen. Set window_name to read only that window (fuzzy title match) or region=[left, top, right, bottom] in virtual-desktop pixels; region wins when both are given. Set language to a BCP-47 tag such as en-US when the text is not in your profile language. Set include_boxes=True to get every line and word with absolute screen coordinates for Click. Set max_chars to change the output cap. Needs the ocr extra and a Windows OCR language pack."
+        },
+        "EventLog": {
+          "description": "Read the Windows event log. Keywords: event log, logs, event viewer, errors, warnings, crash, audit, channel, provider. mode=\"channels\" lists channels with record counts; mode=\"providers\" lists publishers; mode=\"query\" returns a channel's events newest first, one line each; mode=\"count\" returns only how many match. level=\"error\" includes critical and error. since takes 15m, 2h, 3d or an ISO time; provider, event_id, xpath and name narrow the result. Messages are truncated to max_chars. Reading the Security channel needs administrator."
         }
       }
     }
