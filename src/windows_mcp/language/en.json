@@ -84,6 +84,9 @@
         },
         "WaitFor": {
           "description": "Waits until a UI condition is satisfied, polling the Windows accessibility tree inside the tool to avoid repeated Snapshot calls. Conditions: text_exists, active_window, element_exists, element_enabled, focused_element. Provide text and/or window_name depending on the condition. Set use_dom=True for browser DOM text."
+        },
+        "EventLog": {
+          "description": "Read the Windows event log. Keywords: event log, logs, event viewer, errors, warnings, crash, audit, channel, provider. mode=\"channels\" lists channels with record counts; mode=\"providers\" lists publishers; mode=\"query\" returns a channel's events newest first, one line each; mode=\"count\" returns only how many match. level=\"error\" includes critical and error. since takes 15m, 2h, 3d or an ISO time; provider, event_id, xpath and name narrow the result. Messages are truncated to max_chars. Reading the Security channel needs administrator."
         }
       }
     }
