@@ -106,6 +106,9 @@
         },
         "Share": {
           "description": "Gere partilhas SMB e unidades de rede montadas. Palavras-chave: partilha, SMB, UNC, WebDAV, unidade de rede, montar, mapear unidade. mode=\"list\" mostra as partilhas locais com caminho, tipo, observação e utilização; mode=\"info\" detalha uma; mode=\"add\", mode=\"modify\" e mode=\"delete\" alteram partilhas locais e exigem o endpoint de administração; mode=\"mappings\" lista as unidades montadas; mode=\"mount\" liga um caminho UNC SMB ou um URL WebDAV (http:// ou https://) a uma letra de unidade e mode=\"unmount\" desliga-a. As ligações pertencem à sessão de início de sessão, por isso vêm do endpoint sem privilégios. WebDAV requer o serviço WebClient."
+        },
+        "Service": {
+          "description": "Gere serviços do Windows. Modos: list (nome, nome a mostrar e estado; filter e state restringem), info (tipo de arranque, binário, conta, dependências, descrição, PID), start, stop, restart, pause e resume, set (tipo de arranque, nome a mostrar, descrição), install (caminho do binário, tipo de arranque, conta) e uninstall. Os modos de escrita exigem o endpoint de administração. Um serviço desativado não arranca até que set o coloque em demand ou auto."
         }
       }
     }

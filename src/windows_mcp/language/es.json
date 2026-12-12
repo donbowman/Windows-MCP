@@ -105,6 +105,9 @@
         },
         "Share": {
           "description": "Administra recursos compartidos SMB y unidades de red montadas. Palabras clave: recurso compartido, SMB, UNC, WebDAV, unidad de red, montar, asignar unidad. mode=\"list\" muestra los recursos locales con ruta, tipo, comentario y uso; mode=\"info\" detalla uno; mode=\"add\", mode=\"modify\" y mode=\"delete\" cambian recursos locales y necesitan el endpoint de administración; mode=\"mappings\" lista las unidades montadas; mode=\"mount\" conecta una ruta UNC SMB o una URL WebDAV (http:// o https://) a una letra de unidad y mode=\"unmount\" la desconecta. Las conexiones pertenecen a la sesión de inicio, así que vienen del endpoint sin privilegios. WebDAV requiere el servicio WebClient."
+        },
+        "Service": {
+          "description": "Administra servicios de Windows. Modos: list (nombre, nombre para mostrar y estado; filter y state acotan), info (tipo de inicio, binario, cuenta, dependencias, descripción, PID), start, stop, restart, pause y resume, set (tipo de inicio, nombre para mostrar, descripción), install (ruta del binario, tipo de inicio, cuenta) y uninstall. Los modos de escritura necesitan el endpoint de administración. Un servicio deshabilitado no se inicia hasta que set lo ponga en demand o auto."
         }
       }
     }

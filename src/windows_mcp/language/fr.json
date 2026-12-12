@@ -105,6 +105,9 @@
         },
         "Share": {
           "description": "Gère les partages SMB et les lecteurs réseau montés. Mots-clés : partage, SMB, UNC, WebDAV, lecteur réseau, monter, connecter un lecteur. mode=\"list\" affiche les partages locaux avec chemin, type, remarque et utilisation ; mode=\"info\" en détaille un ; mode=\"add\", mode=\"modify\" et mode=\"delete\" modifient les partages locaux et nécessitent le point d'accès administrateur ; mode=\"mappings\" liste les lecteurs montés ; mode=\"mount\" connecte un chemin UNC SMB ou une URL WebDAV (http:// ou https://) à une lettre de lecteur et mode=\"unmount\" le déconnecte. Les connexions appartiennent à la session ouverte, elles viennent donc du point d'accès non élevé. WebDAV nécessite le service WebClient."
+        },
+        "Service": {
+          "description": "Gère les services Windows. Modes : list (nom, nom d'affichage et état ; filter et state restreignent), info (type de démarrage, binaire, compte, dépendances, description, PID), start, stop, restart, pause et resume, set (type de démarrage, nom d'affichage, description), install (chemin du binaire, type de démarrage, compte) et uninstall. Les modes d'écriture nécessitent le point d'accès administrateur. Un service désactivé ne démarre pas avant que set ne le passe en demand ou auto."
         }
       }
     }

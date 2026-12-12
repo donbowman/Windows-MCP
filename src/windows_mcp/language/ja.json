@@ -105,6 +105,9 @@
         },
         "Share": {
           "description": "SMB 共有とマウントされたネットワーク ドライブを管理します。キーワード: 共有、SMB、UNC、WebDAV、ネットワーク ドライブ、マウント、ドライブの割り当て。mode=\"list\" はローカル共有をパス、種類、備考、使用状況とともに表示し、mode=\"info\" は 1 つを詳しく表示します。mode=\"add\"、mode=\"modify\"、mode=\"delete\" はローカル共有を変更し、管理者エンドポイントが必要です。mode=\"mappings\" はマウントされたドライブを一覧表示し、mode=\"mount\" は SMB の UNC パスまたは WebDAV の URL (http:// または https://) をドライブ文字に接続し、mode=\"unmount\" は切断します。接続はログオン セッションに属するため、非管理者エンドポイントから行います。WebDAV には WebClient サービスが必要です。"
+        },
+        "Service": {
+          "description": "Windows サービスを管理します。モード: list (名前、表示名、状態。filter と state で絞り込み)、info (開始種類、バイナリ、アカウント、依存関係、説明、PID)、start、stop、restart、pause、resume、set (開始種類、表示名、説明)、install (バイナリ パス、開始種類、アカウント)、uninstall。書き込みを伴うモードは管理者エンドポイントが必要です。無効化されたサービスは、set で demand または auto にするまで開始できません。"
         }
       }
     }

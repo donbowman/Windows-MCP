@@ -105,6 +105,9 @@
         },
         "Share": {
           "description": "Manage SMB shares and network drives. Modes: list, info, add, modify, delete (local shares, administrator), mappings (connected and remembered), mount and unmount an SMB UNC or WebDAV URL to a drive letter. Mounts belong to the logon session; WebDAV needs the WebClient service."
+        },
+        "Service": {
+          "description": "Manage Windows services. Modes: list (name, display name and state; filter and state narrow it), info (start type, binary, account, dependencies, description, pid), start, stop, restart, pause and resume, set (start type, display name, description), install (binary path, start type, account) and uninstall. Writing modes need the admin endpoint. A disabled service cannot start until set makes it demand or auto."
         }
       }
     }

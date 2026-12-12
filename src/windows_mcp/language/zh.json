@@ -106,6 +106,9 @@
         },
         "Share": {
           "description": "管理 SMB 共享和已装载的网络驱动器。关键词：共享、SMB、UNC、WebDAV、网络驱动器、装载、映射驱动器。mode=\"list\" 显示本地共享的路径、类型、备注和使用情况；mode=\"info\" 显示其中一个的详细信息；mode=\"add\"、mode=\"modify\" 和 mode=\"delete\" 更改本地共享，需要管理员端点；mode=\"mappings\" 列出已装载的驱动器；mode=\"mount\" 将 SMB UNC 路径或 WebDAV URL（http:// 或 https://）连接到驱动器号，mode=\"unmount\" 断开连接。连接属于登录会话，因此来自非管理员端点。WebDAV 需要 WebClient 服务。"
+        },
+        "Service": {
+          "description": "管理 Windows 服务。模式：list（名称、显示名称和状态；filter 和 state 可缩小范围）、info（启动类型、二进制文件、帐户、依赖项、描述、PID）、start、stop、restart、pause 和 resume、set（启动类型、显示名称、描述）、install（二进制路径、启动类型、帐户）和 uninstall。写入模式需要管理员端点。已禁用的服务必须先通过 set 设为 demand 或 auto 才能启动。"
         }
       }
     },
@@ -215,6 +218,9 @@
         },
         "Share": {
           "description": "管理 SMB 共用和已掛載的網路磁碟機。關鍵詞：共用、SMB、UNC、WebDAV、網路磁碟機、掛載、對應磁碟機。mode=\"list\" 顯示本機共用的路徑、類型、備註和使用情況；mode=\"info\" 顯示其中一個的詳細資料；mode=\"add\"、mode=\"modify\" 和 mode=\"delete\" 變更本機共用，需要系統管理員端點；mode=\"mappings\" 列出已掛載的磁碟機；mode=\"mount\" 將 SMB UNC 路徑或 WebDAV URL（http:// 或 https://）連接到磁碟機代號，mode=\"unmount\" 中斷連接。連線屬於登入工作階段，因此來自非管理員端點。WebDAV 需要 WebClient 服務。"
+        },
+        "Service": {
+          "description": "管理 Windows 服務。模式：list（名稱、顯示名稱和狀態；filter 和 state 可縮小範圍）、info（啟動類型、二進位檔、帳戶、相依性、描述、PID）、start、stop、restart、pause 和 resume、set（啟動類型、顯示名稱、描述）、install（二進位路徑、啟動類型、帳戶）和 uninstall。寫入模式需要系統管理員端點。已停用的服務必須先透過 set 設為 demand 或 auto 才能啟動。"
         }
       }
     }

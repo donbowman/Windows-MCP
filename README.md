@@ -742,7 +742,7 @@ is still accepted for compatibility but no longer affects takeover.
 | `balanced` (B) | Everything in A, plus PowerShell, Job `start`/`kill`, Notification, App `launch`/`launch_executable`, Process `kill`, and Clipboard `set`. |
 | `strict` (C) | All tools except ControlStatus, matching the previous gate behavior. |
 
-FileSystem, Registry, Share, Printer, EventLog, Snapshot, Screenshot, ReadText, Scrape, Wait, WaitFor, DisplayInventory,
+FileSystem, Registry, Service, Share, Printer, EventLog, Snapshot, Screenshot, ReadText, Scrape, Wait, WaitFor, DisplayInventory,
 Process `list`, Job `status`, and Clipboard `get` bypass ownership in A and B. This classification
 concerns desktop interference, not permissions or data safety. PowerShell can still
 operate the UI, and file/registry operations can have other side effects.
@@ -957,6 +957,10 @@ MCP Client can access the following tools to interact with Windows:
 - `FileSystem`: Read, write, copy, move, delete, list, search, and inspect files and directories.
   A read returns at most 40,000 characters and says which line offset continues it; use
   `offset`/`limit` to page through a larger file.
+- `Service`: Manage Windows services. `mode="list"`/`mode="info"` read them with state, start
+  type, binary, account and dependencies; `mode="start"`/`mode="stop"`/`mode="restart"` and
+  pause/resume control them; `mode="install"`/`mode="uninstall"` and `mode="set"` change them and
+  need the admin endpoint.
 - `Share`: Manage SMB shares and mounted drives. `mode="list"`/`mode="info"` read local
   shares, `mode="add"`/`mode="modify"`/`mode="delete"` change them (admin endpoint),
   `mode="mappings"` lists mounted drives, and `mode="mount"`/`mode="unmount"` connect an SMB

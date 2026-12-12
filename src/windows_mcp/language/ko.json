@@ -105,6 +105,9 @@
         },
         "Share": {
           "description": "SMB 공유와 마운트된 네트워크 드라이브를 관리합니다. 키워드: 공유, SMB, UNC, WebDAV, 네트워크 드라이브, 마운트, 드라이브 매핑. mode=\"list\" 는 로컬 공유를 경로, 종류, 설명, 사용량과 함께 보여 주고, mode=\"info\" 는 하나를 자세히 보여 줍니다. mode=\"add\", mode=\"modify\", mode=\"delete\" 는 로컬 공유를 변경하며 관리자 엔드포인트가 필요합니다. mode=\"mappings\" 는 마운트된 드라이브를 나열하고, mode=\"mount\" 는 SMB UNC 경로 또는 WebDAV URL(http:// 또는 https://)을 드라이브 문자에 연결하며 mode=\"unmount\" 는 연결을 끊습니다. 연결은 로그온 세션에 속하므로 비관리자 엔드포인트에서 수행합니다. WebDAV에는 WebClient 서비스가 필요합니다."
+        },
+        "Service": {
+          "description": "Windows 서비스를 관리합니다. 모드: list(이름, 표시 이름, 상태; filter 와 state 로 좁힘), info(시작 유형, 바이너리, 계정, 종속성, 설명, PID), start, stop, restart, pause, resume, set(시작 유형, 표시 이름, 설명), install(바이너리 경로, 시작 유형, 계정), uninstall. 쓰기 모드는 관리자 엔드포인트가 필요합니다. 비활성화된 서비스는 set 으로 demand 또는 auto 로 바꾸기 전에는 시작할 수 없습니다."
         }
       }
     }

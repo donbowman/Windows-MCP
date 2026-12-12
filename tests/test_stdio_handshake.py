@@ -63,6 +63,7 @@ EXPECTED_TOOLS = {
     "Share",
     "Registry",
     "Scrape",
+    "Service",
     "Screenshot",
     "Scroll",
     "Shortcut",
