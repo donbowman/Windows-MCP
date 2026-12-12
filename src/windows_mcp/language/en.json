@@ -108,6 +108,9 @@
         },
         "Service": {
           "description": "Manage Windows services. Modes: list (name, display name and state; filter and state narrow it), info (start type, binary, account, dependencies, description, pid), start, stop, restart, pause and resume, set (start type, display name, description), install (binary path, start type, account) and uninstall. Writing modes need the admin endpoint. A disabled service cannot start until set makes it demand or auto."
+        },
+        "Session": {
+          "description": "Control the interactive Windows session. Modes: status reports the session id, user, connection state and input desktop; lock locks the workstation, which then needs the user's password to unlock; minimize_all minimizes every open window like Show desktop. status is read-only; lock and minimize_all change the desktop."
         }
       }
     }

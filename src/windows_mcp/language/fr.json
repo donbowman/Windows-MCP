@@ -108,6 +108,9 @@
         },
         "Service": {
           "description": "Gère les services Windows. Modes : list (nom, nom d'affichage et état ; filter et state restreignent), info (type de démarrage, binaire, compte, dépendances, description, PID), start, stop, restart, pause et resume, set (type de démarrage, nom d'affichage, description), install (chemin du binaire, type de démarrage, compte) et uninstall. Les modes d'écriture nécessitent le point d'accès administrateur. Un service désactivé ne démarre pas avant que set ne le passe en demand ou auto."
+        },
+        "Session": {
+          "description": "Contrôle la session Windows interactive. Modes : status indique l'id de session, l'utilisateur, l'état de connexion et le bureau d'entrée ; lock verrouille la station de travail, qui exige ensuite le mot de passe de l'utilisateur ; minimize_all réduit toutes les fenêtres ouvertes comme Afficher le bureau. status est en lecture seule ; lock et minimize_all modifient le bureau."
         }
       }
     }

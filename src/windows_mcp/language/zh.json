@@ -109,6 +109,9 @@
         },
         "Service": {
           "description": "管理 Windows 服务。模式：list（名称、显示名称和状态；filter 和 state 可缩小范围）、info（启动类型、二进制文件、帐户、依赖项、描述、PID）、start、stop、restart、pause 和 resume、set（启动类型、显示名称、描述）、install（二进制路径、启动类型、帐户）和 uninstall。写入模式需要管理员端点。已禁用的服务必须先通过 set 设为 demand 或 auto 才能启动。"
+        },
+        "Session": {
+          "description": "控制交互式 Windows 会话。模式：status 报告会话 ID、用户、连接状态和输入桌面；lock 锁定工作站，解锁需要用户密码；minimize_all 像“显示桌面”一样最小化所有打开的窗口。status 只读；lock 和 minimize_all 会更改桌面。"
         }
       }
     },
@@ -221,6 +224,9 @@
         },
         "Service": {
           "description": "管理 Windows 服務。模式：list（名稱、顯示名稱和狀態；filter 和 state 可縮小範圍）、info（啟動類型、二進位檔、帳戶、相依性、描述、PID）、start、stop、restart、pause 和 resume、set（啟動類型、顯示名稱、描述）、install（二進位路徑、啟動類型、帳戶）和 uninstall。寫入模式需要系統管理員端點。已停用的服務必須先透過 set 設為 demand 或 auto 才能啟動。"
+        },
+        "Session": {
+          "description": "控制互動式 Windows 工作階段。模式：status 報告工作階段 ID、使用者、連線狀態和輸入桌面；lock 鎖定工作站，解除鎖定需要使用者密碼；minimize_all 像「顯示桌面」一樣最小化所有開啟的視窗。status 唯讀；lock 和 minimize_all 會變更桌面。"
         }
       }
     }

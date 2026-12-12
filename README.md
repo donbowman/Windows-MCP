@@ -961,6 +961,9 @@ MCP Client can access the following tools to interact with Windows:
   type, binary, account and dependencies; `mode="start"`/`mode="stop"`/`mode="restart"` and
   pause/resume control them; `mode="install"`/`mode="uninstall"` and `mode="set"` change them and
   need the admin endpoint.
+- `Session`: Control the interactive session. `mode="status"` reports the session id, user,
+  connection state and input desktop; `mode="lock"` locks the workstation (the user's password is
+  needed to unlock); `mode="minimize_all"` minimizes every open window.
 - `Share`: Manage SMB shares and mounted drives. `mode="list"`/`mode="info"` read local
   shares, `mode="add"`/`mode="modify"`/`mode="delete"` change them (admin endpoint),
   `mode="mappings"` lists mounted drives, and `mode="mount"`/`mode="unmount"` connect an SMB

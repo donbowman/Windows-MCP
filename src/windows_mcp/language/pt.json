@@ -109,6 +109,9 @@
         },
         "Service": {
           "description": "Gere serviços do Windows. Modos: list (nome, nome a mostrar e estado; filter e state restringem), info (tipo de arranque, binário, conta, dependências, descrição, PID), start, stop, restart, pause e resume, set (tipo de arranque, nome a mostrar, descrição), install (caminho do binário, tipo de arranque, conta) e uninstall. Os modos de escrita exigem o endpoint de administração. Um serviço desativado não arranca até que set o coloque em demand ou auto."
+        },
+        "Session": {
+          "description": "Controla a sessão interativa do Windows. Modos: status reporta o id de sessão, o utilizador, o estado da ligação e o ambiente de trabalho de entrada; lock bloqueia a estação de trabalho, que depois exige a palavra-passe do utilizador; minimize_all minimiza todas as janelas abertas como Mostrar ambiente de trabalho. status é só de leitura; lock e minimize_all alteram o ambiente de trabalho."
         }
       }
     }

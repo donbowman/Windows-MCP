@@ -34,6 +34,7 @@ MODES = {
     "Process": {"list": "other", "kill": "possible"},
     "Job": {"start": "possible", "status": "other", "kill": "possible"},
     "Clipboard": {"get": "other", "set": "possible"},
+    "Session": {"status": "other", "lock": "possible", "minimize_all": "possible"},
 }
 CLASSIFIED_TOOLS = DIRECT | POSSIBLE | OTHER | MODES.keys() | {"ControlStatus"}
 

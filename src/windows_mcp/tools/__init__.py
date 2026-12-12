@@ -18,6 +18,7 @@ from windows_mcp.tools import (
     share,
     scrape,
     service,
+    session,
     shell,
     snapshot,
 )
@@ -41,6 +42,7 @@ _MODULES = [
     read_text,
     registry,
     service,
+    session,
     share,
 ]
 

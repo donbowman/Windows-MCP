@@ -108,6 +108,9 @@
         },
         "Service": {
           "description": "Windows 서비스를 관리합니다. 모드: list(이름, 표시 이름, 상태; filter 와 state 로 좁힘), info(시작 유형, 바이너리, 계정, 종속성, 설명, PID), start, stop, restart, pause, resume, set(시작 유형, 표시 이름, 설명), install(바이너리 경로, 시작 유형, 계정), uninstall. 쓰기 모드는 관리자 엔드포인트가 필요합니다. 비활성화된 서비스는 set 으로 demand 또는 auto 로 바꾸기 전에는 시작할 수 없습니다."
+        },
+        "Session": {
+          "description": "대화형 Windows 세션을 제어합니다. 모드: status 는 세션 ID, 사용자, 연결 상태, 입력 데스크톱을 보고하고, lock 은 워크스테이션을 잠가 사용자의 암호로만 잠금을 해제할 수 있게 하며, minimize_all 은 바탕 화면 보기처럼 모든 창을 최소화합니다. status 는 읽기 전용이고 lock 과 minimize_all 은 데스크톱을 변경합니다."
         }
       }
     }

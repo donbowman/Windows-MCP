@@ -108,6 +108,9 @@
         },
         "Service": {
           "description": "Windows サービスを管理します。モード: list (名前、表示名、状態。filter と state で絞り込み)、info (開始種類、バイナリ、アカウント、依存関係、説明、PID)、start、stop、restart、pause、resume、set (開始種類、表示名、説明)、install (バイナリ パス、開始種類、アカウント)、uninstall。書き込みを伴うモードは管理者エンドポイントが必要です。無効化されたサービスは、set で demand または auto にするまで開始できません。"
+        },
+        "Session": {
+          "description": "対話型の Windows セッションを制御します。モード: status はセッション ID、ユーザー、接続状態、入力デスクトップを報告し、lock はワークステーションをロックして解除にユーザーのパスワードを要求し、minimize_all はデスクトップの表示と同様にすべてのウィンドウを最小化します。status は読み取り専用で、lock と minimize_all はデスクトップを変更します。"
         }
       }
     }
