@@ -19,7 +19,7 @@ logger = logging.getLogger(__name__)
 def register(mcp, *, get_desktop, get_analytics):
     @mcp.tool(
         name="Share",
-        description="Manage SMB shares and mounted network drives. Keywords: share, SMB, UNC, WebDAV, network drive, mount, map drive. mode=\"list\" shows the local shares with path, kind, remark and uses; mode=\"info\" details one; mode=\"add\", mode=\"modify\" and mode=\"delete\" change local shares and need the admin endpoint; mode=\"mappings\" lists mounted drives; mode=\"mount\" connects an SMB UNC or a WebDAV URL (http:// or https://) to a drive letter and mode=\"unmount\" disconnects it. Mounts belong to the logon session, so they come from the non-elevated endpoint. WebDAV needs the WebClient service enabled.",
+        description="Manage SMB shares and network drives. Modes: list, info, add, modify, delete (local shares, administrator), mappings (connected and remembered), mount and unmount an SMB UNC or WebDAV URL to a drive letter. Mounts belong to the logon session; WebDAV needs the WebClient service.",
         annotations=ToolAnnotations(
             title="Share",
             readOnlyHint=False,
