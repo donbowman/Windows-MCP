@@ -14,19 +14,11 @@ from windows_mcp.service.api import ServiceError
 
 logger = logging.getLogger(__name__)
 
-DESCRIPTION = (
-    "Manage Windows services. Modes: list (name, display name and state; filter and state "
-    "narrow it), info (start type, binary, account, dependencies, description, pid), start, "
-    "stop, restart, pause and resume, set (start type, display name, description), install "
-    "(binary path, start type, account) and uninstall. Writing modes need the admin "
-    "endpoint. A disabled service cannot start until set makes it demand or auto."
-)
-
 
 def register(mcp, *, get_desktop, get_analytics):
     @mcp.tool(
         name="Service",
-        description=DESCRIPTION,
+        description="Manage Windows services. Modes: list (name, display name and state; filter and state narrow it), info (start type, binary, account, dependencies, description, pid), start, stop, restart, pause and resume, set (start type, display name, description), install (binary path, start type, account) and uninstall. Writing modes need the admin endpoint. A disabled service cannot start until set makes it demand or auto.",
         annotations=ToolAnnotations(
             title="Service",
             readOnlyHint=False,
