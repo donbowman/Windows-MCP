@@ -15,21 +15,11 @@ from windows_mcp.share.api import ShareError
 
 logger = logging.getLogger(__name__)
 
-DESCRIPTION = (
-    "Manage SMB shares and mounted network drives. Keywords: share, SMB, UNC, WebDAV, "
-    'network drive, mount, map drive. mode="list" shows the local shares with path, kind, '
-    'remark and uses; mode="info" details one; mode="add", mode="modify" and mode="delete" '
-    'change local shares and need the admin endpoint; mode="mappings" lists mounted drives; '
-    'mode="mount" connects an SMB UNC or a WebDAV URL (http:// or https://) to a drive '
-    'letter and mode="unmount" disconnects it. Mounts belong to the logon session, so they '
-    "come from the non-elevated endpoint. WebDAV needs the WebClient service enabled."
-)
-
 
 def register(mcp, *, get_desktop, get_analytics):
     @mcp.tool(
         name="Share",
-        description=DESCRIPTION,
+        description="Manage SMB shares and mounted network drives. Keywords: share, SMB, UNC, WebDAV, network drive, mount, map drive. mode=\"list\" shows the local shares with path, kind, remark and uses; mode=\"info\" details one; mode=\"add\", mode=\"modify\" and mode=\"delete\" change local shares and need the admin endpoint; mode=\"mappings\" lists mounted drives; mode=\"mount\" connects an SMB UNC or a WebDAV URL (http:// or https://) to a drive letter and mode=\"unmount\" disconnects it. Mounts belong to the logon session, so they come from the non-elevated endpoint. WebDAV needs the WebClient service enabled.",
         annotations=ToolAnnotations(
             title="Share",
             readOnlyHint=False,
