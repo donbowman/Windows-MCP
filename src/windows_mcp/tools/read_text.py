@@ -18,18 +18,6 @@ from windows_mcp.tools._snapshot_helpers import _as_region
 
 logger = logging.getLogger(__name__)
 
-DESCRIPTION = (
-    "Read text on screen with the Windows OCR engine. Keywords: OCR, read text, screen "
-    "text, image text, canvas, terminal. Accessibility trees expose text only for controls "
-    "that implement a text pattern; canvas, terminal, video and image content exposes none, "
-    "so this reads pixels instead. By default it reads the whole screen. Set window_name to "
-    "read only that window (fuzzy title match) or region=[left, top, right, bottom] in "
-    "virtual-desktop pixels; region wins when both are given. Set language to a BCP-47 tag "
-    "such as en-US when the text is not in your profile language. Set include_boxes=True to "
-    "get every line and word with absolute screen coordinates for Click. Set max_chars to "
-    "change the output cap. Needs the ocr extra and a Windows OCR language pack."
-)
-
 
 def _find_window(desktop, window_name: str):
     """Fuzzy-match *window_name* against the open windows, newest list first."""
@@ -89,7 +77,7 @@ def place(rect) -> str:
 def register(mcp, *, get_desktop, get_analytics):
     @mcp.tool(
         name="ReadText",
-        description=DESCRIPTION,
+        description="Read text on screen with the Windows OCR engine. Keywords: OCR, read text, screen text, image text, canvas, terminal. Accessibility trees expose text only for controls that implement a text pattern; canvas, terminal, video and image content exposes none, so this reads pixels instead. By default it reads the whole screen. Set window_name to read only that window (fuzzy title match) or region=[left, top, right, bottom] in virtual-desktop pixels; region wins when both are given. Set language to a BCP-47 tag such as en-US when the text is not in your profile language. Set include_boxes=True to get every line and word with absolute screen coordinates for Click. Set max_chars to change the output cap. Needs the ocr extra and a Windows OCR language pack.",
         annotations=ToolAnnotations(
             title="ReadText",
             readOnlyHint=True,
