@@ -14,22 +14,11 @@ from windows_mcp.printer.api import PrinterError
 
 logger = logging.getLogger(__name__)
 
-DESCRIPTION = (
-    "Manage printers and their queues. Keywords: printer, printing, spooler, driver, port, "
-    'print queue, print job. mode="list" shows each printer with driver, port and status; '
-    'mode="info" details one; mode="jobs" lists its queue and mode="job" cancels, pauses, '
-    'resumes or restarts one by job_id; mode="drivers" and mode="ports" list the values '
-    'mode="add" accepts. mode="add" needs name, driver and port; mode="modify" changes '
-    'comment, location or port; mode="delete" removes a printer by exact name; '
-    'mode="default" shows or sets the default printer. Adding, deleting and modifying need '
-    "an administrator; driver installation is not supported."
-)
-
 
 def register(mcp, *, get_desktop, get_analytics):
     @mcp.tool(
         name="Printer",
-        description=DESCRIPTION,
+        description="Manage printers and their queues. Keywords: printer, printing, spooler, driver, port, print queue, print job. mode=\"list\" shows each printer with driver, port and status; mode=\"info\" details one; mode=\"jobs\" lists its queue and mode=\"job\" cancels, pauses, resumes or restarts one by job_id; mode=\"drivers\" and mode=\"ports\" list the values mode=\"add\" accepts. mode=\"add\" needs name, driver and port; mode=\"modify\" changes comment, location or port; mode=\"delete\" removes a printer by exact name; mode=\"default\" shows or sets the default printer. Adding, deleting and modifying need an administrator; driver installation is not supported.",
         annotations=ToolAnnotations(
             title="Printer",
             readOnlyHint=False,
