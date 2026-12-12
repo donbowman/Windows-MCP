@@ -14,21 +14,11 @@ from windows_mcp.eventlog.api import EventLogError
 
 logger = logging.getLogger(__name__)
 
-DESCRIPTION = (
-    'Read the Windows event log. Keywords: event log, logs, event viewer, errors, warnings, '
-    'crash, audit, channel, provider. mode="channels" lists channels with record counts; '
-    'mode="providers" lists publishers; mode="query" returns a channel\'s events newest first, '
-    'one line each; mode="count" returns only how many match. level="error" includes critical '
-    "and error. since takes 15m, 2h, 3d or an ISO time; provider, event_id, xpath and name "
-    "narrow the result. Messages are truncated to max_chars. Reading the Security channel "
-    "needs administrator."
-)
-
 
 def register(mcp, *, get_desktop, get_analytics):
     @mcp.tool(
         name="EventLog",
-        description=DESCRIPTION,
+        description="Read the Windows event log. Keywords: event log, logs, event viewer, errors, warnings, crash, audit, channel, provider. mode=\"channels\" lists channels with record counts; mode=\"providers\" lists publishers; mode=\"query\" returns a channel's events newest first, one line each; mode=\"count\" returns only how many match. level=\"error\" includes critical and error. since takes 15m, 2h, 3d or an ISO time; provider, event_id, xpath and name narrow the result. Messages are truncated to max_chars. Reading the Security channel needs administrator.",
         annotations=ToolAnnotations(
             title="EventLog",
             readOnlyHint=True,
