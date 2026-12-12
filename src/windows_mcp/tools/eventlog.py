@@ -18,7 +18,7 @@ logger = logging.getLogger(__name__)
 def register(mcp, *, get_desktop, get_analytics):
     @mcp.tool(
         name="EventLog",
-        description="Read the Windows event log. Keywords: event log, logs, event viewer, errors, warnings, crash, audit, channel, provider. mode=\"channels\" lists channels with record counts; mode=\"providers\" lists publishers; mode=\"query\" returns a channel's events newest first, one line each; mode=\"count\" returns only how many match. level=\"error\" includes critical and error. since takes 15m, 2h, 3d or an ISO time; provider, event_id, xpath and name narrow the result. Messages are truncated to max_chars. Reading the Security channel needs administrator.",
+        description="Read the Windows event log. Modes: channels with record counts, providers, query (newest first, one line per event) or count. Filter by level (error includes critical), relative or ISO time window, provider or event id. Security needs administrator. Message text is capped per event.",
         annotations=ToolAnnotations(
             title="EventLog",
             readOnlyHint=True,
