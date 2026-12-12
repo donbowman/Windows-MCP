@@ -955,6 +955,8 @@ MCP Client can access the following tools to interact with Windows:
 - `App`: Launch an application by Start Menu name or strictly by executable path with separated argv and optional cwd; resize, move, and switch between windows.
 - `PowerShell`: To execute PowerShell commands.
 - `FileSystem`: Read, write, copy, move, delete, list, search, and inspect files and directories.
+  A read returns at most 40,000 characters and says which line offset continues it; use
+  `offset`/`limit` to page through a larger file.
 - `Share`: Manage SMB shares and mounted drives. `mode="list"`/`mode="info"` read local
   shares, `mode="add"`/`mode="modify"`/`mode="delete"` change them (admin endpoint),
   `mode="mappings"` lists mounted drives, and `mode="mount"`/`mode="unmount"` connect an SMB
